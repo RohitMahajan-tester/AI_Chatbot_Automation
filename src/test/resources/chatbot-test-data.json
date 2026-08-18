@@ -1,0 +1,9 @@
+{
+  "questions": [
+    {"id":"DATA-001","category":"General","question":"Hello","expectedKeyword":"hello"},
+    {"id":"DATA-002","category":"Support","question":"What are your support hours?","expectedKeyword":"support"},
+    {"id":"DATA-003","category":"Account","question":"How can I reset my password?","expectedKeyword":"password"},
+    {"id":"DATA-004","category":"Contact","question":"How can I contact support?","expectedKeyword":"support"},
+    {"id":"DATA-005","category":"Out of Scope","question":"Tell me a joke","expectedKeyword":""}
+  ]
+}
